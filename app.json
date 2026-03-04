@@ -1,0 +1,25 @@
+{
+  "pages": [
+    "pages/component/index",
+    "pages/api/index"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "样例学习",
+    "navigationBarBackgroundColor": "#fbf9fe",
+    "backgroundColor": "#fbf9fe"
+  },
+  "tabBar": {
+    "list":[
+     {
+      "pagePath":"pages/component/index",
+      "iconPath": "image/icon_component.png",
+      "selectedIconPath": "image/icon_component_HL.png",
+      "text": "组件"
+     },{
+      "pagePath": "pages/api/index",
+      "text":"api"
+     }
+    ]
+  }
+}
