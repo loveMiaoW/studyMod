@@ -1,11 +1,12 @@
 {
   "pages": [
     "pages/component/index",
-    "pages/api/index"
+    "pages/api/index",
+    "pages/component/component-pages/view/view"
   ],
   "window": {
     "navigationBarTextStyle": "black",
-    "navigationBarTitleText": "样例学习",
+    "navigationBarTitleText": "演示",
     "navigationBarBackgroundColor": "#fbf9fe",
     "backgroundColor": "#fbf9fe"
   },

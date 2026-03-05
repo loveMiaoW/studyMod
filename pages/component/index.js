@@ -20,6 +20,12 @@ Page({
         open:false,
         pages:['button','checkbox','form','input','label','picker','radion','slider','switch']
       },
+      {
+        id:"feedback",
+        name:"操作反馈",
+        open:false,
+        pages:['action-sheet','modal','toast','loading']
+      },
 
     ]
   },
