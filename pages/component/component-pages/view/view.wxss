@@ -1,58 +1,73 @@
-.flex-wrp{
-  height: 100px;
-  display:flex;
-  background-color: #FFFFFF;
-}
-.flex-item{
-  width: 100px;
-  height: 100px;
-  color: #FFFFFF;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
 .page {
   min-height: 100%;
   flex: 1;
-  background-color: #FBF9FE;
+  background-color: #ffffff;
   font-size: 32rpx;
   font-family: -apple-system-font,Helvetica Neue,Helvetica,sans-serif;
   overflow: hidden;
 }
-.head{
+
+.page_head {
+  background-color: aquamarine;
   padding: 50rpx 50rpx 100rpx 50rpx;
   text-align: center;
 }
-.title{
+
+.page_title {
+  background-color: blue;
   display: inline-block;
   padding: 20rpx 40rpx;
   font-size: 32rpx;
   color: #AAAAAA;
   border-bottom: 1px solid #CCCCCC;
 }
-.desc{
+
+.page_desc {
   display: none;
   margin-top: 20rpx;
   font-size: 26rpx;
   color: #BBBBBB;
+  background-color: bisque;
+}
+.body {
+  min-height: 100%;
+  flex: 1;
+  overflow: hidden;
+  background-color:antiquewhite;
 }
 
-.section{
+.section {
   margin-bottom: 80rpx;
 }
-.section_gap{
-  padding: 0 30rpx;
-}
-.section__title{
+
+.section_title {
   margin-bottom: 16rpx;
   padding-left: 30rpx;
   padding-right: 30rpx;
 }
-.section_gap .section__title{
-  padding-left: 0;
-  padding-right: 0;
-}
-.section__ctn{
 
+.flex_wrp {
+  height: 100%;
+  display: flex;
+  background-color: #FFFFFF;
+}
+
+.flex_item {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bc_green {
+  background-color: #09BB07;
+}
+
+.bc_red {
+  background-color: #F76260;
+}
+
+.bc_blue {
+  background-color: #10AEFF;
 }
