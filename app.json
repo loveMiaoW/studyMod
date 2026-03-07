@@ -2,7 +2,8 @@
   "pages": [
     "pages/component/index",
     "pages/api/index",
-    "pages/component/component-pages/view/view"
+    "pages/component/component-pages/view/view",
+    "pages/component/component-pages/scroll-view/scroll-view"
   ],
   "window": {
     "navigationBarTextStyle": "black",
