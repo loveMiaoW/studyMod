@@ -2,7 +2,7 @@
 App({
 
   onLaunch:function() {
-    
+    console.log("app is running!")
   },
 
   onShow:function() {
